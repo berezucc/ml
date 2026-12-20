@@ -1,0 +1,58 @@
+{
+  "environment": {
+    "python": "3.12.14",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "device": "cpu",
+    "threads": 1,
+    "deterministic": true,
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scikit-learn": "1.9.1",
+      "torch": "2.14.0",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "recipe": {
+    "id": "Adam_lr0.0001",
+    "method": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0,
+    "beta1": 0.9,
+    "beta2": 0.999
+  },
+  "epochs": 100,
+  "batch_size": 128,
+  "folds": [
+    1,
+    2,
+    3
+  ],
+  "seeds": [
+    44,
+    45,
+    46
+  ],
+  "dr_settings_sha256": "a386d58d6e7f23cee109cdd66b8c758be2a5fcb14f6ac9c57f7bd21bae351082",
+  "optimizer_settings_sha256": "bec57822180a28e9161b3fcdb72de274fe82f74266c5053bd0cdd99b92219782",
+  "sample_sha256": "7ad3e7ab39c32b7e2547cc2406a863b253f0aa7421ef6afc5e8ca134d7d15eba",
+  "development_sha256": "8d4dc2de07ac42bfcb039ba0e86bffc2bcb3facce8220f0acc4186bb4d4318b9",
+  "folds_sha256": "213fcd3f23a9f19e3578e2f7166308bd39ef7c0a8c8c6d608c8483c9caff37bd",
+  "test_sha256": "98e93485923f94212462d82ab909b20d9d1301f7225aab82bf74d5d238fae159",
+  "fits": 36,
+  "original_state_matches_ol": 0,
+  "max_original_val_loss_delta_ol": 1.0251998901367188e-05,
+  "max_original_test_metric_delta_ol": {
+    "test_accuracy": 0.0005000000000000004,
+    "test_macro_f1": 0.001034943393705856,
+    "test_balanced_accuracy": 0.0010471204188481908
+  },
+  "deterministic_replays": [
+    "Original",
+    "ICA"
+  ],
+  "fit_scope": "preprocessing and DR fitted on each training fold",
+  "test_protocol": "mean metrics of nine fixed fold-and-seed models per representation"
+}

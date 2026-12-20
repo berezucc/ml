@@ -1,0 +1,4 @@
+fold,train_rows,val_rows,scaler_rows,disjoint
+1,10666,5334,10666,True
+2,10667,5333,10667,True
+3,10667,5333,10667,True

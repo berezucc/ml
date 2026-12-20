@@ -1,0 +1,77 @@
+{
+  "python": "3.12.14",
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "sample_sha256": "7ad3e7ab39c32b7e2547cc2406a863b253f0aa7421ef6afc5e8ca134d7d15eba",
+  "fit_scope": "full SL sample",
+  "input_columns": [
+    "BMI",
+    "MentHlth",
+    "PhysHlth",
+    "Age",
+    "Education",
+    "Income",
+    "Diabetes_012_0.0",
+    "Diabetes_012_1.0",
+    "Diabetes_012_2.0",
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "AnyHealthcare",
+    "NoDocbcCost",
+    "DiffWalk",
+    "Sex"
+  ],
+  "candidate_dimensions": [
+    4,
+    8,
+    12,
+    16,
+    20
+  ],
+  "seeds": [
+    44,
+    45,
+    46
+  ],
+  "pca": {
+    "n_components": 10,
+    "svd_solver": "full",
+    "variance_target": 0.85
+  },
+  "ica": {
+    "n_components": 20,
+    "random_state": 44,
+    "whiten": "unit-variance",
+    "fun": "logcosh",
+    "max_iter": 1000,
+    "tol": 0.001,
+    "match_floor": 0.85
+  },
+  "rp": {
+    "n_components": 16,
+    "random_state": 44
+  },
+  "ica_choice": "Largest dimension meeting convergence and match criteria",
+  "rp_choice": "Smallest dimension meeting both error limits across seeds",
+  "rp_diagnostics": {
+    "pair_seed": 44,
+    "pairs_drawn": 10000,
+    "pairs_used": 9999,
+    "median_limit": 0.2,
+    "p90_limit": 0.35
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "sample_sha256": "7ad3e7ab39c32b7e2547cc2406a863b253f0aa7421ef6afc5e8ca134d7d15eba",
+  "fit_scope": "full SL sample",
+  "part1_settings_sha256": "7fd3dcd3ece83a1ca226f0d1e370cac19d1103624111143c71d893b3020312d4",
+  "part2_settings_sha256": "a386d58d6e7f23cee109cdd66b8c758be2a5fcb14f6ac9c57f7bd21bae351082",
+  "representations": {
+    "pca": {
+      "n_components": 10,
+      "svd_solver": "full",
+      "variance_target": 0.85
+    },
+    "ica": {
+      "n_components": 20,
+      "random_state": 44,
+      "whiten": "unit-variance",
+      "fun": "logcosh",
+      "max_iter": 1000,
+      "tol": 0.001,
+      "match_floor": 0.85
+    },
+    "rp": {
+      "n_components": 16,
+      "random_state": 44
+    }
+  },
+  "counts": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    16
+  ],
+  "seeds": [
+    44,
+    45,
+    46
+  ],
+  "silhouette_seed": 44,
+  "silhouette_rows": 3000,
+  "km_n_init": 10,
+  "km_init": "k-means++",
+  "km_max_iter": 300,
+  "gmm_n_init": 3,
+  "gmm_init": "kmeans",
+  "gmm_max_iter": 500,
+  "gmm_tol": 0.001,
+  "gmm_reg_covar": 1e-05,
+  "covariances": [
+    "diag",
+    "full"
+  ],
+  "selected": [
+    {
+      "representation": "PCA",
+      "method": "K-Means",
+      "dimensions": 10,
+      "k": 2,
+      "covariance": "none",
+      "boundary": true
+    },
+    {
+      "representation": "PCA",
+      "method": "GMM",
+      "dimensions": 10,
+      "k": 16,
+      "covariance": "full",
+      "boundary": true
+    },
+    {
+      "representation": "ICA",
+      "method": "K-Means",
+      "dimensions": 20,
+      "k": 5,
+      "covariance": "none",
+      "boundary": false
+    },
+    {
+      "representation": "ICA",
+      "method": "GMM",
+      "dimensions": 20,
+      "k": 16,
+      "covariance": "full",
+      "boundary": true
+    },
+    {
+      "representation": "RP",
+      "method": "K-Means",
+      "dimensions": 16,
+      "k": 2,
+      "covariance": "none",
+      "boundary": true
+    },
+    {
+      "representation": "RP",
+      "method": "GMM",
+      "dimensions": 16,
+      "k": 16,
+      "covariance": "full",
+      "boundary": true
+    }
+  ],
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.1",
+    "threadpoolctl": "3.6.0"
+  }
+}

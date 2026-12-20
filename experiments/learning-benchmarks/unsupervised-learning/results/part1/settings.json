@@ -1,0 +1,66 @@
+{
+  "python": "3.12.14",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "sample_sha256": "7ad3e7ab39c32b7e2547cc2406a863b253f0aa7421ef6afc5e8ca134d7d15eba",
+  "sl_settings": {
+    "target": "GenHlth",
+    "sample_size": 20000,
+    "sample_seed": 42,
+    "split_seed": 43,
+    "test_fraction": 0.2,
+    "stratify": "GenHlth",
+    "cv_folds": 3,
+    "cv_seed": 44,
+    "source_file": "diabetes_012_health_indicators_BRFSS2015.csv",
+    "source_sha256": "a971809d0786d2d7d7f6070f83dfe8af9d860ea33a79e0e2701c8a49f78f9861"
+  },
+  "counts": [
+    2,
+    3,
+    5,
+    8,
+    10
+  ],
+  "seeds": [
+    44,
+    45,
+    46
+  ],
+  "covariance_types": [
+    "diag",
+    "full"
+  ],
+  "silhouette_rows": 3000,
+  "silhouette_seed": 44,
+  "km_n_init": 10,
+  "km_max_iter": 300,
+  "km_init": "k-means++",
+  "gmm_n_init": 3,
+  "gmm_max_iter": 500,
+  "gmm_tol": 0.001,
+  "gmm_reg_covar": 1e-05,
+  "gmm_init": "kmeans",
+  "scaled_columns": [
+    "BMI",
+    "MentHlth",
+    "PhysHlth",
+    "Age",
+    "Education",
+    "Income"
+  ],
+  "encoded_columns": [
+    "Diabetes_012"
+  ],
+  "fit_scope": "full SL sample; descriptive only",
+  "selected_kmeans_k": 2,
+  "selected_gmm_k": 10,
+  "selected_gmm_covariance": "full",
+  "representative_seed": 44
+}

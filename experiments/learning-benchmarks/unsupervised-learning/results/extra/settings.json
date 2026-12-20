@@ -1,0 +1,28 @@
+{
+  "sample_rows": 4000,
+  "sample_seed": 44,
+  "neighbour_count": 15,
+  "perplexities": [
+    15,
+    30,
+    50
+  ],
+  "tsne_seeds": [
+    44,
+    45
+  ],
+  "tsne_init": "random",
+  "tsne_learning_rate": "auto",
+  "tsne_iterations": 1000,
+  "display_perplexity": 30,
+  "display_seed": 44,
+  "pca_variance": 0.3837703582194253,
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.1",
+    "threadpoolctl": "3.6.0"
+  },
+  "fit_scope": "same 4000 rows for both displays, with labels excluded"
+}

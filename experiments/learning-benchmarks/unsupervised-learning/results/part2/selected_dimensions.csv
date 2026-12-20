@@ -1,0 +1,4 @@
+method,components,diagnostic,value,fraction_of_inputs
+PCA,10,Cumulative variance,0.8723569003947179,0.43478260869565216
+ICA,20,10th percentile matched correlation,0.890910499246529,0.8695652173913043
+RP,16,Worst-seed 90th percentile distance error,0.3219966050315781,0.6956521739130435

@@ -1,0 +1,7 @@
+representation,method,dimensions,k,covariance,boundary
+PCA,K-Means,10,2,none,True
+PCA,GMM,10,16,full,True
+ICA,K-Means,20,5,none,False
+ICA,GMM,20,16,full,True
+RP,K-Means,16,2,none,True
+RP,GMM,16,16,full,True

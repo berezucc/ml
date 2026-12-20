@@ -1,0 +1,72 @@
+{
+  "environment": {
+    "python": "3.12.14",
+    "platform": "macOS-27.0.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "device": "cpu",
+    "threads": 1,
+    "deterministic": true,
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scikit-learn": "1.9.1",
+      "torch": "2.14.0",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "recipe": {
+    "id": "Adam_lr0.0001",
+    "method": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0,
+    "beta1": 0.9,
+    "beta2": 0.999
+  },
+  "epochs": 100,
+  "batch_size": 128,
+  "folds": [
+    1,
+    2,
+    3
+  ],
+  "seeds": [
+    44,
+    45,
+    46
+  ],
+  "part1_settings_sha256": "7fd3dcd3ece83a1ca226f0d1e370cac19d1103624111143c71d893b3020312d4",
+  "part4_settings_sha256": "4909f22e2d672b1db5162c3edc2a8b733da765e6901593ad69822b6a2e68dd53",
+  "sample_sha256": "7ad3e7ab39c32b7e2547cc2406a863b253f0aa7421ef6afc5e8ca134d7d15eba",
+  "development_sha256": "8d4dc2de07ac42bfcb039ba0e86bffc2bcb3facce8220f0acc4186bb4d4318b9",
+  "folds_sha256": "213fcd3f23a9f19e3578e2f7166308bd39ef7c0a8c8c6d608c8483c9caff37bd",
+  "test_sha256": "98e93485923f94212462d82ab909b20d9d1301f7225aab82bf74d5d238fae159",
+  "fits": 27,
+  "cluster_configs": {
+    "K-Means": {
+      "n_clusters": 2,
+      "init": "k-means++",
+      "n_init": 10,
+      "max_iter": 300,
+      "random_state": 44
+    },
+    "GMM": {
+      "n_components": 10,
+      "covariance_type": "full",
+      "n_init": 3,
+      "init_params": "kmeans",
+      "max_iter": 500,
+      "tol": 0.001,
+      "reg_covar": 1e-05,
+      "random_state": 44
+    }
+  },
+  "cluster_features": {
+    "K-Means": "append centroid distances",
+    "GMM": "append posterior probabilities"
+  },
+  "original_state_matches_part4": 9,
+  "original_test_metrics_match_part4": true,
+  "fit_scope": "encoder and clustering fitted on each training fold",
+  "test_protocol": "mean metrics of nine fixed fold-and-seed models per representation"
+}

@@ -1,0 +1,4 @@
+representation,dimensions,fit_seconds,converged,warnings
+PCA,10,0.010875083040446043,True,
+ICA,20,0.09791945805773139,True,
+RP,16,0.0014959999825805426,True,
