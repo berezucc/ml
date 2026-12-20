@@ -1,0 +1,43 @@
+{
+  "configs": [
+    {
+      "id": "rhc_s0.001_r0",
+      "method": "RHC",
+      "step_size": 0.001,
+      "restarts": 0,
+      "restart_scale": 0.1
+    },
+    {
+      "id": "sa_s0.01_t0.001",
+      "method": "SA",
+      "step_size": 0.01,
+      "temperature": 0.001
+    },
+    {
+      "id": "ga_p20_s0.01",
+      "method": "GA",
+      "population_size": 20,
+      "mutation_step_size": 0.01,
+      "initialization_step_size": 0.01,
+      "mutation_rate": 0.1
+    }
+  ],
+  "budget": 10000,
+  "folds": [
+    1,
+    2,
+    3
+  ],
+  "seeds": [
+    44,
+    45,
+    46
+  ],
+  "criterion": "mean final best validation loss over three folds at seed 44",
+  "ties": [
+    "lower fold standard deviation",
+    "configuration ID"
+  ],
+  "screening_summary_sha256": "e760e573776476d0cfd8340641a9423dd35eae88c0b12c9eb20c23602afeb58c",
+  "confirmation_summary_sha256": "be1c31e1ad0b1c3920b3a6912f22132eb43321a4c502c9c5f7451c49086cf892"
+}

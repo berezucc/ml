@@ -1,0 +1,47 @@
+{
+  "stage": "screening",
+  "candidate": {
+    "id": "ga_p20_s0.01",
+    "method": "GA",
+    "population_size": 20,
+    "mutation_step_size": 0.01,
+    "initialization_step_size": 0.01,
+    "mutation_rate": 0.1
+  },
+  "effective_settings": {
+    "population_size": 20,
+    "mutation_step_size": 0.01,
+    "initialization_step_size": 0.01,
+    "mutation_rate": 0.1,
+    "random_state": 11044
+  },
+  "budget": 1000,
+  "fold": 1,
+  "seed": 44,
+  "ro_seed": 11044,
+  "baseline_run": "fold1_seed44_2f0ebd81d029",
+  "baseline_state": "112bf4217b6e2afe746d29495fcbf06cee16b97f5301aabf2f1a5da80be2efd7",
+  "baseline_config_sha256": "2886332c2076859a9ce16041c5e6b2b2f17d12301d91ecb44af1617b13b23d35",
+  "data_sha256": "8d4dc2de07ac42bfcb039ba0e86bffc2bcb3facce8220f0acc4186bb4d4318b9",
+  "folds_sha256": "213fcd3f23a9f19e3578e2f7166308bd39ef7c0a8c8c6d608c8483c9caff37bd",
+  "environment": {
+    "python": "3.12.14",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "device": "cpu",
+    "threads": 1,
+    "deterministic": true,
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scikit-learn": "1.9.1",
+      "torch": "2.14.0",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.6.0",
+      "pyperch": "0.4.0"
+    }
+  },
+  "code_sha256": "8898b78861614a07ed556251f3a4a80d214c291a55cfa68043ba7adb872cb7a5",
+  "objective": "full validation mean cross-entropy",
+  "parameters": 165
+}

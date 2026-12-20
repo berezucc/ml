@@ -1,0 +1,38 @@
+{
+  "id": "adam_control",
+  "family": "nn",
+  "fold": 3,
+  "seed": 45,
+  "run": "adam_control_f3_s45_a7c3828d7511",
+  "parameters": 1989,
+  "epochs": 100,
+  "gradient_evals": 8400,
+  "boosting_rounds": 0,
+  "seconds": 2.170444499934092,
+  "diagnostic_passes": 22,
+  "initial_state_sha256": "961545fe5e700aaa66c7548700351864fce2835a091efd3aff6275f70e768b57",
+  "state_sha256": "273f85714ef3ec9bedde4d9ca71a7d47e0fac41839e3747fbcc415c74acdf215",
+  "train_class_counts": [
+    1905,
+    3746,
+    3180,
+    1328,
+    508
+  ],
+  "class_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "train_loss": 1.1196143627166748,
+  "train_accuracy": 0.4885159838755039,
+  "train_macro_f1": 0.4613785140576723,
+  "train_balanced_accuracy": 0.4461162439374401,
+  "val_loss": 1.133297085762024,
+  "val_accuracy": 0.4742171385711607,
+  "val_macro_f1": 0.43393340037872263,
+  "val_balanced_accuracy": 0.4204828839206637,
+  "loss_gap": 0.013682723045349121
+}

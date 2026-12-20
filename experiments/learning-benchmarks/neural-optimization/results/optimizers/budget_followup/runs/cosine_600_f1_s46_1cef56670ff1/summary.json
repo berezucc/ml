@@ -1,0 +1,38 @@
+{
+  "id": "cosine_600",
+  "family": "nn",
+  "fold": 1,
+  "seed": 46,
+  "run": "cosine_600_f1_s46_1cef56670ff1",
+  "parameters": 1989,
+  "epochs": 600,
+  "gradient_evals": 50400,
+  "boosting_rounds": 0,
+  "seconds": 13.05327183380723,
+  "diagnostic_passes": 122,
+  "initial_state_sha256": "27a4c5cb2995d5ac61b8ee7e18aa22c9b0aad79bbf5f7b7d11475c17a29f980c",
+  "state_sha256": "464c83176ef50a6ebfcca41b0476cb028859f7e44fb934e9b9bf3cf9ba2023be",
+  "train_class_counts": [
+    1904,
+    3746,
+    3181,
+    1327,
+    508
+  ],
+  "class_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "train_loss": 1.0664671659469604,
+  "train_accuracy": 0.5158447402962685,
+  "train_macro_f1": 0.49608554014166784,
+  "train_balanced_accuracy": 0.48018728687312046,
+  "val_loss": 1.1625125408172607,
+  "val_accuracy": 0.4668166479190101,
+  "val_macro_f1": 0.44249465385423264,
+  "val_balanced_accuracy": 0.4261572665616306,
+  "loss_gap": 0.09604537487030029
+}

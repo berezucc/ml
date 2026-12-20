@@ -1,0 +1,45 @@
+{
+  "stage": "main",
+  "candidate": {
+    "id": "sa_s0.01_t0.001",
+    "method": "SA",
+    "step_size": 0.01,
+    "temperature": 0.001
+  },
+  "effective_settings": {
+    "step_size": 0.01,
+    "temperature": 0.001,
+    "random_state": 12046,
+    "min_temperature": 1e-05,
+    "cooling": 0.9995395429679862
+  },
+  "budget": 10000,
+  "fold": 2,
+  "seed": 46,
+  "ro_seed": 12046,
+  "baseline_run": "fold2_seed46_1dd467da82c2",
+  "baseline_state": "011c4444256869623f95a85bc577e19c76968fdc0739ceb3fe0a12f07cb3c3d3",
+  "baseline_config_sha256": "9939750032054d3d7ce5192ce34714a06ae1088a81bceac786cb3ff46856d4d4",
+  "data_sha256": "8d4dc2de07ac42bfcb039ba0e86bffc2bcb3facce8220f0acc4186bb4d4318b9",
+  "folds_sha256": "213fcd3f23a9f19e3578e2f7166308bd39ef7c0a8c8c6d608c8483c9caff37bd",
+  "environment": {
+    "python": "3.12.14",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "device": "cpu",
+    "threads": 1,
+    "deterministic": true,
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scikit-learn": "1.9.1",
+      "torch": "2.14.0",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.6.0",
+      "pyperch": "0.4.0"
+    }
+  },
+  "code_sha256": "8898b78861614a07ed556251f3a4a80d214c291a55cfa68043ba7adb872cb7a5",
+  "objective": "full validation mean cross-entropy",
+  "parameters": 165
+}

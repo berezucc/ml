@@ -1,0 +1,4 @@
+method,config_id,val_loss,val_std,folds
+Adam,combo_dropout_weight_decay,1.1349289814631145,0.006142573875273558,3
+Adam,combo_input_noise_patience_weight_decay,1.133642276128133,0.005565688900270478,3
+Adam,combo_patience_weight_decay,1.1336476802825928,0.00546264656241879,3

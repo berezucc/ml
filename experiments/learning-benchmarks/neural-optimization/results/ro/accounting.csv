@@ -1,0 +1,5 @@
+stage,status,active,runs,function_evals,recorded_search_seconds
+confirmation,complete,True,18,54000,27.518431417644024
+main,complete,True,27,270000,134.31851950008422
+screening,complete,True,18,18000,8.893230540910736
+smoke,complete,True,3,300,0.15306479181163013

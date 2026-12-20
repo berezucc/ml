@@ -1,0 +1,38 @@
+{
+  "id": "lr1e4_300",
+  "family": "nn",
+  "fold": 3,
+  "seed": 46,
+  "run": "lr1e4_300_f3_s46_9302c42401c0",
+  "parameters": 1989,
+  "epochs": 300,
+  "gradient_evals": 25200,
+  "boosting_rounds": 0,
+  "seconds": 6.375613749958575,
+  "diagnostic_passes": 62,
+  "initial_state_sha256": "27a4c5cb2995d5ac61b8ee7e18aa22c9b0aad79bbf5f7b7d11475c17a29f980c",
+  "state_sha256": "85d2b74c69da2355ec0a7844a21339f2c06d72cab1d8b70c83279099bd15d4a4",
+  "train_class_counts": [
+    1905,
+    3746,
+    3180,
+    1328,
+    508
+  ],
+  "class_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "train_loss": 1.101345181465149,
+  "train_accuracy": 0.49920314990156556,
+  "train_macro_f1": 0.4738745499213962,
+  "train_balanced_accuracy": 0.4585623125241257,
+  "val_loss": 1.1378508806228638,
+  "val_accuracy": 0.4689668104256516,
+  "val_macro_f1": 0.4282139038010359,
+  "val_balanced_accuracy": 0.4155329863758791,
+  "loss_gap": 0.036505699157714844
+}

@@ -1,0 +1,17 @@
+part,stage,status,active,time_scope,runs,gradient_evals,function_evals,seconds
+baseline,references,complete,True,training_and_diagnostics,9,75600,0,13.433202542131767
+optimizers,adam_refinement,complete,True,training_and_diagnostics,9,75600,0,23.2177604988683
+optimizers,confirmation,complete,True,training_and_diagnostics,42,352800,0,100.42475704289973
+optimizers,contrasts,complete,True,training_and_diagnostics,45,378000,0,111.3439426633995
+optimizers,decay_correction,complete,True,training_and_diagnostics,27,226800,0,68.44745387649164
+optimizers,main,complete,True,training_and_diagnostics,63,529200,0,144.14435366285034
+optimizers,screening,complete,True,training_and_diagnostics,21,176400,0,49.281500790966675
+optimizers,sensitivity,complete,True,training_and_diagnostics,18,151200,0,47.5355005832389
+regularization,combinations,complete,True,training_and_diagnostics,9,75600,0,25.90483512612991
+regularization,confirmation,complete,True,training_and_diagnostics,33,277200,0,90.19686799962074
+regularization,main,complete,True,training_and_diagnostics,27,226800,0,71.63463371060789
+regularization,screening,complete,True,training_and_diagnostics,16,134400,0,45.606881458545104
+ro,confirmation,complete,True,search,18,0,54000,27.518431417644024
+ro,main,complete,True,search,27,0,270000,134.31851950008422
+ro,screening,complete,True,search,18,0,18000,8.893230540910736
+ro,smoke,complete,True,search,3,0,300,0.15306479181163002

@@ -1,0 +1,5 @@
+reproductions/
+
+# Archived checkpoints for experiment replay
+!results/optimizers/budget_followup/runs/
+!results/**/*.pt

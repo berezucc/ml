@@ -1,0 +1,46 @@
+{
+  "configs": [
+    {
+      "method": "Adam",
+      "lr": 0.0001,
+      "weight_decay": 0.0,
+      "beta1": 0.9,
+      "beta2": 0.999,
+      "id": "decay_check_Adam"
+    },
+    {
+      "method": "AdamW",
+      "lr": 0.0001,
+      "weight_decay": 0.01,
+      "beta1": 0.9,
+      "beta2": 0.999,
+      "id": "decay_check_AdamW"
+    },
+    {
+      "method": "AdamL2",
+      "lr": 0.0001,
+      "weight_decay": 0.01,
+      "beta1": 0.9,
+      "beta2": 0.999,
+      "id": "decay_check_AdamL2"
+    }
+  ],
+  "epochs": 100,
+  "batch_size": 128,
+  "folds": [
+    1,
+    2,
+    3
+  ],
+  "seeds": [
+    44,
+    45,
+    46
+  ],
+  "threshold": 1.131,
+  "original_selection_sha256": "bec57822180a28e9161b3fcdb72de274fe82f74266c5053bd0cdd99b92219782",
+  "reason": "The original AdamW decay multiplier rounded to 1 in float32.",
+  "decay_rule": "Fixed coefficient 0.01; no sweep or selection from validation or test scores.",
+  "timing": "Correction specified after the original test results were viewed.",
+  "test_interpretation": "Descriptive post-hoc correction on the existing test set; not a new untouched holdout."
+}

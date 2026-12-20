@@ -1,0 +1,35 @@
+{
+  "part": "optimizers",
+  "stage": "decay_correction",
+  "epochs": 100,
+  "batch_size": 128,
+  "environment": {
+    "python": "3.12.14",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "device": "cpu",
+    "threads": 1,
+    "deterministic": true,
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scikit-learn": "1.9.1",
+      "torch": "2.14.0",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "data_sha256": "8d4dc2de07ac42bfcb039ba0e86bffc2bcb3facce8220f0acc4186bb4d4318b9",
+  "folds_sha256": "213fcd3f23a9f19e3578e2f7166308bd39ef7c0a8c8c6d608c8483c9caff37bd",
+  "code_sha256": "124ee2a152052f0fc290e3cb2f17918422e37caf6603bc3395b9f1f765425601",
+  "candidate": {
+    "method": "AdamL2",
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "id": "decay_check_AdamL2"
+  },
+  "fold": 1,
+  "seed": 45
+}

@@ -1,0 +1,161 @@
+{
+  "scope": "Fresh validation-only replay of the retained longer-training follow-up.",
+  "selection": "Settings and budgets fixed from the previous exploration; no new tuning.",
+  "configs": [
+    {
+      "family": "nn",
+      "hidden": [
+        32,
+        32
+      ],
+      "lr": 0.0001,
+      "epochs": 100,
+      "class_power": 0.0,
+      "dropout": 0.0,
+      "decay": 0.0,
+      "cosine": false,
+      "id": "adam_control"
+    },
+    {
+      "family": "nn",
+      "hidden": [
+        32,
+        32
+      ],
+      "lr": 0.0003,
+      "epochs": 300,
+      "class_power": 0.0,
+      "dropout": 0.0,
+      "decay": 0.0,
+      "cosine": true,
+      "id": "cosine3e4"
+    },
+    {
+      "family": "nn",
+      "hidden": [
+        32,
+        32
+      ],
+      "lr": 0.0001,
+      "epochs": 300,
+      "class_power": 0.0,
+      "dropout": 0.0,
+      "decay": 0.0,
+      "cosine": false,
+      "id": "lr1e4_300"
+    },
+    {
+      "family": "nn",
+      "hidden": [
+        32,
+        32
+      ],
+      "lr": 0.0001,
+      "epochs": 600,
+      "class_power": 0.0,
+      "dropout": 0.0,
+      "decay": 0.0,
+      "cosine": false,
+      "id": "constant_600"
+    },
+    {
+      "family": "nn",
+      "hidden": [
+        32,
+        32
+      ],
+      "lr": 0.0003,
+      "epochs": 600,
+      "class_power": 0.0,
+      "dropout": 0.0,
+      "decay": 0.0,
+      "cosine": true,
+      "id": "cosine_600"
+    }
+  ],
+  "pilots": [
+    {
+      "family": "nn",
+      "hidden": [
+        32,
+        32
+      ],
+      "lr": 0.0001,
+      "epochs": 600,
+      "class_power": 0.0,
+      "dropout": 0.0,
+      "decay": 0.0,
+      "cosine": false,
+      "id": "constant_600"
+    },
+    {
+      "family": "nn",
+      "hidden": [
+        32,
+        32
+      ],
+      "lr": 0.0003,
+      "epochs": 600,
+      "class_power": 0.0,
+      "dropout": 0.0,
+      "decay": 0.0,
+      "cosine": true,
+      "id": "cosine_600"
+    },
+    {
+      "family": "nn",
+      "hidden": [
+        32,
+        32
+      ],
+      "lr": 0.0001,
+      "epochs": 1000,
+      "class_power": 0.0,
+      "dropout": 0.0,
+      "decay": 0.0,
+      "cosine": false,
+      "id": "constant_1000"
+    },
+    {
+      "family": "nn",
+      "hidden": [
+        32,
+        32
+      ],
+      "lr": 0.0003,
+      "epochs": 1000,
+      "class_power": 0.0,
+      "dropout": 0.0,
+      "decay": 0.0,
+      "cosine": true,
+      "id": "cosine_1000"
+    }
+  ],
+  "folds": [
+    1,
+    2,
+    3
+  ],
+  "seeds": [
+    44,
+    45,
+    46
+  ],
+  "checkpoint": "Final budget",
+  "test_access": false,
+  "development_sha256": "8d4dc2de07ac42bfcb039ba0e86bffc2bcb3facce8220f0acc4186bb4d4318b9",
+  "folds_sha256": "213fcd3f23a9f19e3578e2f7166308bd39ef7c0a8c8c6d608c8483c9caff37bd",
+  "source_sha256": "01f9c8f836a8b4dea19f5fff375ac3d15b9f8202a2765dc679a02c954d91c0b9",
+  "original_engine_sha256": "f5e5b2671db5ddfdd67f6b27ff27bdcb054e4d2292af230d13519080c92345b3",
+  "environment": {
+    "python": "3.12.14",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "threads": 1,
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scikit-learn": "1.9.1",
+      "torch": "2.14.0"
+    }
+  }
+}

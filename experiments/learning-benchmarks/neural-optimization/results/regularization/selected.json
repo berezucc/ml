@@ -1,0 +1,60 @@
+{
+  "configs": [
+    {
+      "method": "Adam",
+      "lr": 0.0001,
+      "weight_decay": 0.0,
+      "beta1": 0.9,
+      "beta2": 0.999,
+      "id": "Adam_baseline",
+      "mechanism": "baseline"
+    },
+    {
+      "method": "Adam",
+      "lr": 0.0001,
+      "weight_decay": 0.0001,
+      "beta1": 0.9,
+      "beta2": 0.999,
+      "id": "weight_decay_0.0001",
+      "mechanism": "weight_decay"
+    },
+    {
+      "method": "Adam",
+      "lr": 0.0001,
+      "weight_decay": 0.0001,
+      "beta1": 0.9,
+      "beta2": 0.999,
+      "id": "combo_input_noise_patience_weight_decay",
+      "mechanism": "combination",
+      "patience": 10,
+      "input_noise": 0.01
+    }
+  ],
+  "roles": {
+    "Adam_baseline": "baseline",
+    "weight_decay_0.0001": "single",
+    "combo_input_noise_patience_weight_decay": "combination"
+  },
+  "adam": {
+    "id": "Adam_lr0.0001",
+    "method": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0,
+    "beta1": 0.9,
+    "beta2": 0.999
+  },
+  "epochs": 100,
+  "folds": [
+    1,
+    2,
+    3
+  ],
+  "seeds": [
+    44,
+    45,
+    46
+  ],
+  "selection": "mean validation loss over three folds at seed 44",
+  "confirmation_sha256": "6dc2ba8568e9beccea37f69c1dd65f2c954acc82c7b422515d9f445367237c98",
+  "combinations_sha256": "beb449ce3af2ab23f0d99e1dbd6262338148c03c5bf333a8a84f23f0d739757e"
+}

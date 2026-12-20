@@ -1,0 +1,19 @@
+{
+  "candidate": {
+    "family": "nn",
+    "hidden": [
+      32,
+      32
+    ],
+    "lr": 0.0003,
+    "epochs": 600,
+    "class_power": 0.0,
+    "dropout": 0.0,
+    "decay": 0.0,
+    "cosine": true,
+    "id": "cosine_600"
+  },
+  "fold": 3,
+  "seed": 45,
+  "protocol_sha256": "25b80dcdea5dafed7c2537f142858ccdaebc32e954b2996de7e34403768b53e2"
+}

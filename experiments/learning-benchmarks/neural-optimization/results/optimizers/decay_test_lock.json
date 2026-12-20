@@ -1,0 +1,285 @@
+{
+  "models": [
+    {
+      "run": "decay_check_Adam_fold1_seed44_e312630a00c0",
+      "method": "Adam",
+      "fold": 1,
+      "seed": 44,
+      "state_sha256": "6525207e37a7bd85c475c64eae9b4904bfd8670c3546095752a76795a0d7339f",
+      "artifacts_sha256": "61f8aac8189d74d2071c40f80c2eebe65ea700f50573a2234d0ee1ae6d86579a"
+    },
+    {
+      "run": "decay_check_AdamW_fold1_seed44_d99cb1dc3772",
+      "method": "AdamW",
+      "fold": 1,
+      "seed": 44,
+      "state_sha256": "de214814ef6b9d6201e1b09bd2928a013511b9a1281cd9c0e6cc9c669264d9b8",
+      "artifacts_sha256": "588bded00c0735e254bc28dbd7bfa025eae1e01e90964716eacf3b2b83ad1221"
+    },
+    {
+      "run": "decay_check_AdamL2_fold1_seed44_54005142ac39",
+      "method": "AdamL2",
+      "fold": 1,
+      "seed": 44,
+      "state_sha256": "e1c307005093a796ce3f1143a834a6f6a1de432e137e43422fe8c5502fbdf583",
+      "artifacts_sha256": "31428830a755ece492e4cdc5b773d7c05156f2de1ea2ba44428e5572f3d991c1"
+    },
+    {
+      "run": "decay_check_Adam_fold1_seed45_51f89b38bfcf",
+      "method": "Adam",
+      "fold": 1,
+      "seed": 45,
+      "state_sha256": "87b8a9668f552778bf2bcfd0e01ae6f1296bd79b5c7097e1cb913963c2c88e76",
+      "artifacts_sha256": "fc003f0bc91552421a30cab0c97ffc8856b17d1ac966542eb295b95f728d536a"
+    },
+    {
+      "run": "decay_check_AdamW_fold1_seed45_c8df72d24f86",
+      "method": "AdamW",
+      "fold": 1,
+      "seed": 45,
+      "state_sha256": "5319572729ef0008ce52cc4155aada2c96e7836aee73eb44a2a8d7ef1f48e2ba",
+      "artifacts_sha256": "6686e47965e894ff7a2c89d65772d0be17854a60cb7c252841ee7d1aaa40d45e"
+    },
+    {
+      "run": "decay_check_AdamL2_fold1_seed45_fb46360cc3f2",
+      "method": "AdamL2",
+      "fold": 1,
+      "seed": 45,
+      "state_sha256": "bf79c49cc16b0df001821d8b951ee7ebd2210248d63cb0ae86b00fc2378cf65f",
+      "artifacts_sha256": "fc385c2b3680018d1a54c92f344030e52d264d4122fd2d093cc82926256db780"
+    },
+    {
+      "run": "decay_check_Adam_fold1_seed46_daf2dd83c12b",
+      "method": "Adam",
+      "fold": 1,
+      "seed": 46,
+      "state_sha256": "b70c8f8b319213402704bc9ac6489e06710158e5dc9151856973c7bf3771be16",
+      "artifacts_sha256": "00d5c6f0c804c8c24f2ac43ef0f097877ee46a0fad498406acc8259f26f39f90"
+    },
+    {
+      "run": "decay_check_AdamW_fold1_seed46_89464c05ea69",
+      "method": "AdamW",
+      "fold": 1,
+      "seed": 46,
+      "state_sha256": "65e5dc1f047711b0b13836ea5062ac80ac141f22aed15fcf1c3651fa8626d705",
+      "artifacts_sha256": "d7e1f1e86a0eff35bf5767589aa18f8950963104e5ac96c876661890387f2143"
+    },
+    {
+      "run": "decay_check_AdamL2_fold1_seed46_c3f8e8b23ac2",
+      "method": "AdamL2",
+      "fold": 1,
+      "seed": 46,
+      "state_sha256": "d842c07d6c69cbcd75a57b11fcf6f2350ec0acb54214acf17226478c778ad460",
+      "artifacts_sha256": "ff95ff13ac263ff34807c12ffe932add35b74ef91099b55f163524a1c84deb56"
+    },
+    {
+      "run": "decay_check_Adam_fold2_seed44_96cf736f54a1",
+      "method": "Adam",
+      "fold": 2,
+      "seed": 44,
+      "state_sha256": "c6bc4a54c3cdabfaaede6008a110a1736e0642a50308d63497e2d13fcafa82b6",
+      "artifacts_sha256": "e8286c958b6b5d35aaa76046caa1bad6563dd5f79b7faa9b0b91c4cc5a11b002"
+    },
+    {
+      "run": "decay_check_AdamW_fold2_seed44_d8143d558423",
+      "method": "AdamW",
+      "fold": 2,
+      "seed": 44,
+      "state_sha256": "dce9ce1538d565c5353e1d15a5989d06fd0d95d55408c87fcfe95290794e0023",
+      "artifacts_sha256": "56d22d303389ed3b236d3776843765cdb3642d6a28c5ef9f5e2068345b01a62a"
+    },
+    {
+      "run": "decay_check_AdamL2_fold2_seed44_8d6d97f2d44b",
+      "method": "AdamL2",
+      "fold": 2,
+      "seed": 44,
+      "state_sha256": "9abbb03ab971246c2d60dcfaaa62ee9c6489d9f48d8d32b3be47a982320bb3a8",
+      "artifacts_sha256": "a655eaafaeb3c6f267124d0922b82968bf6abe93673a2436f8e327dee33da3c3"
+    },
+    {
+      "run": "decay_check_Adam_fold2_seed45_498fcc32dabc",
+      "method": "Adam",
+      "fold": 2,
+      "seed": 45,
+      "state_sha256": "1621428c66c3ccfcf61bc4b29e6ac217dd6dbd708e39cc98bcf23377840cc42f",
+      "artifacts_sha256": "2119f10e9f5ac48034f8e0c9c2d2879666600c2b43847176159cc74ae3b4aac9"
+    },
+    {
+      "run": "decay_check_AdamW_fold2_seed45_e967f640b6d5",
+      "method": "AdamW",
+      "fold": 2,
+      "seed": 45,
+      "state_sha256": "8f8cee334e5dce4fb3b02f152077e576a137d21df340cad4e11b36a9ae3a5fb2",
+      "artifacts_sha256": "d59dac43b98460684af7e79924956d81a18b87a3ae2644a85138ad568af6429b"
+    },
+    {
+      "run": "decay_check_AdamL2_fold2_seed45_1ef1c8cc05d9",
+      "method": "AdamL2",
+      "fold": 2,
+      "seed": 45,
+      "state_sha256": "a2eadc730ba1088a3070e8396c791407d96474ad6961050296ea9e9cb18f0523",
+      "artifacts_sha256": "46a04a2c650a113daf9cc83bbbf99c1621a4c775580802390915e1dcf09f168b"
+    },
+    {
+      "run": "decay_check_Adam_fold2_seed46_fb0c5f9829e2",
+      "method": "Adam",
+      "fold": 2,
+      "seed": 46,
+      "state_sha256": "5fa005ee53fa29dcdebe4e7bbe571630dc75be3bae668e3b4481f3802235ea28",
+      "artifacts_sha256": "44ac23196014f8e470c0b5cda5f4b04dea61b7d555835151b4e9b2d27e187a22"
+    },
+    {
+      "run": "decay_check_AdamW_fold2_seed46_fa7e8767a390",
+      "method": "AdamW",
+      "fold": 2,
+      "seed": 46,
+      "state_sha256": "4feacefe1ce1e144f9a742cb23bc9a5b460e64e3a3bbf41c546f1243b98c6486",
+      "artifacts_sha256": "f1f3e8c58406fdfa4e8efae7389f7461cef3f17aea84fe0b12a87bf8f5a24339"
+    },
+    {
+      "run": "decay_check_AdamL2_fold2_seed46_965f7d833e60",
+      "method": "AdamL2",
+      "fold": 2,
+      "seed": 46,
+      "state_sha256": "f8d90180de429c2c67de2f65ed2f6c6dd0b7104c12997f130817b6b80d79dc2b",
+      "artifacts_sha256": "421fb5632fdce00251fc432cf962192d8963b920ca2d360fcc81d9e841e40072"
+    },
+    {
+      "run": "decay_check_Adam_fold3_seed44_a5031bcb2552",
+      "method": "Adam",
+      "fold": 3,
+      "seed": 44,
+      "state_sha256": "597d913b6d5d685cc9d0265e8225f69a2bd9a3b3cf3b1bdc046c8c97dfcfdd05",
+      "artifacts_sha256": "35e19541e0c40494c68f387671227e00caf26bbc63d24fc26326e9140d34a474"
+    },
+    {
+      "run": "decay_check_AdamW_fold3_seed44_ff4f99b79791",
+      "method": "AdamW",
+      "fold": 3,
+      "seed": 44,
+      "state_sha256": "9d9480acaef3403a418f16e63754ff5d5453c38b1d8de358dfe8588f4e5f0df2",
+      "artifacts_sha256": "76d6e15c77ac79b846824aee8f9cc29dd0c7e3b76101436d964384ad6f366bf0"
+    },
+    {
+      "run": "decay_check_AdamL2_fold3_seed44_6372deaaddfb",
+      "method": "AdamL2",
+      "fold": 3,
+      "seed": 44,
+      "state_sha256": "11a23ad349035d6442043e818a3a861576aab2d0f6d69df337e02f3e39239bc9",
+      "artifacts_sha256": "ee9207fafe2eac2df47db7ef144053f76205384d33a74fc7155580cc1fa00b87"
+    },
+    {
+      "run": "decay_check_Adam_fold3_seed45_313a1f4a7ded",
+      "method": "Adam",
+      "fold": 3,
+      "seed": 45,
+      "state_sha256": "273f85714ef3ec9bedde4d9ca71a7d47e0fac41839e3747fbcc415c74acdf215",
+      "artifacts_sha256": "7466a2bbccc73868f25a0b6cc88d6ddd1c5a002983d5f2f77fb418db4c78a7ed"
+    },
+    {
+      "run": "decay_check_AdamW_fold3_seed45_bbf917289b97",
+      "method": "AdamW",
+      "fold": 3,
+      "seed": 45,
+      "state_sha256": "8422d44d6a5b3837b5691b4f4deceff3474f132ee8ff6bec4e71a5a4f0275a03",
+      "artifacts_sha256": "eea43c5d1ad53c29d7d24eb090d3288dfb195fce5d77915838d0b3eddee6753c"
+    },
+    {
+      "run": "decay_check_AdamL2_fold3_seed45_f258ca203315",
+      "method": "AdamL2",
+      "fold": 3,
+      "seed": 45,
+      "state_sha256": "24ba3ce5816213e1f6874e5d98b3a0ca6851b0a81f19915d93a69f2cff477a17",
+      "artifacts_sha256": "1545583ec8c2582bdc5abbc856c0939440fa56ca753c59b630d700fdaf5168fd"
+    },
+    {
+      "run": "decay_check_Adam_fold3_seed46_e370327ea4ca",
+      "method": "Adam",
+      "fold": 3,
+      "seed": 46,
+      "state_sha256": "67cd035cb1d983ba2480c1b38819f0508c9b7dbc3f3e1d777371d646009f990c",
+      "artifacts_sha256": "77fbce07f48d6a18b61ba5445fb553878ac44dab210c4c705fc26a0f5a3b949f"
+    },
+    {
+      "run": "decay_check_AdamW_fold3_seed46_d813f7f903d2",
+      "method": "AdamW",
+      "fold": 3,
+      "seed": 46,
+      "state_sha256": "c4c377635feec972cdb1fb210d6d84a70d7af493bac79dbba2bd5116f3007f59",
+      "artifacts_sha256": "88ba471916566f2345510ecfaad827215a66c8fe94ba30671f5774d16641d14e"
+    },
+    {
+      "run": "decay_check_AdamL2_fold3_seed46_e7f127ccb648",
+      "method": "AdamL2",
+      "fold": 3,
+      "seed": 46,
+      "state_sha256": "6bae44fbec578ec84c963f996c1d1b024f45d61d8b988cbfe836c3ca52ef56c1",
+      "artifacts_sha256": "b8dc1d180c5b5117e938a9a89c4a4365d19c50314678e94c327c3c0d61ddfd3f"
+    }
+  ],
+  "protocol": {
+    "configs": [
+      {
+        "method": "Adam",
+        "lr": 0.0001,
+        "weight_decay": 0.0,
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "id": "decay_check_Adam"
+      },
+      {
+        "method": "AdamW",
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "id": "decay_check_AdamW"
+      },
+      {
+        "method": "AdamL2",
+        "lr": 0.0001,
+        "weight_decay": 0.01,
+        "beta1": 0.9,
+        "beta2": 0.999,
+        "id": "decay_check_AdamL2"
+      }
+    ],
+    "epochs": 100,
+    "batch_size": 128,
+    "folds": [
+      1,
+      2,
+      3
+    ],
+    "seeds": [
+      44,
+      45,
+      46
+    ],
+    "threshold": 1.131,
+    "original_selection_sha256": "bec57822180a28e9161b3fcdb72de274fe82f74266c5053bd0cdd99b92219782",
+    "reason": "The original AdamW decay multiplier rounded to 1 in float32.",
+    "decay_rule": "Fixed coefficient 0.01; no sweep or selection from validation or test scores.",
+    "timing": "Correction specified after the original test results were viewed.",
+    "test_interpretation": "Descriptive post-hoc correction on the existing test set; not a new untouched holdout."
+  },
+  "environment": {
+    "python": "3.12.14",
+    "platform": "macOS-26.6.2-arm64-arm-64bit",
+    "machine": "arm64",
+    "device": "cpu",
+    "threads": 1,
+    "deterministic": true,
+    "versions": {
+      "numpy": "2.5.3",
+      "pandas": "3.0.5",
+      "scikit-learn": "1.9.1",
+      "torch": "2.14.0",
+      "joblib": "1.6.0",
+      "threadpoolctl": "3.6.0"
+    }
+  },
+  "test_sha256": "98e93485923f94212462d82ab909b20d9d1301f7225aab82bf74d5d238fae159",
+  "code_sha256": "124ee2a152052f0fc290e3cb2f17918422e37caf6603bc3395b9f1f765425601",
+  "interpretation": "Descriptive post-hoc correction on the existing test set; not a new untouched holdout."
+}

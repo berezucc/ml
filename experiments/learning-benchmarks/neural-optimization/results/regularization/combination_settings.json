@@ -1,0 +1,33 @@
+[
+  {
+    "method": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "id": "combo_patience_weight_decay",
+    "mechanism": "combination",
+    "patience": 10
+  },
+  {
+    "method": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "id": "combo_input_noise_patience_weight_decay",
+    "mechanism": "combination",
+    "patience": 10,
+    "input_noise": 0.01
+  },
+  {
+    "method": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "beta1": 0.9,
+    "beta2": 0.999,
+    "id": "combo_dropout_weight_decay",
+    "mechanism": "combination",
+    "dropout": 0.1
+  }
+]

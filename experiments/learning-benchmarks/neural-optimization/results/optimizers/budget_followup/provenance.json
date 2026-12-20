@@ -1,0 +1,352 @@
+{
+  "scope": "Fresh validation-only replay of the retained longer-training follow-up.",
+  "test_passes": 0,
+  "selection": "Settings and budgets fixed from the previous exploration; no new tuning.",
+  "archive": "historical-local-archive",
+  "original_protocols": {
+    "high_value": {
+      "candidates": [
+        {
+          "family": "nn",
+          "hidden": [
+            32,
+            32
+          ],
+          "lr": 0.0001,
+          "epochs": 100,
+          "class_power": 0.0,
+          "dropout": 0.0,
+          "decay": 0.0,
+          "cosine": false,
+          "id": "adam_control"
+        },
+        {
+          "family": "nn",
+          "hidden": [
+            32,
+            32
+          ],
+          "lr": 0.0003,
+          "epochs": 100,
+          "class_power": 0.0,
+          "dropout": 0.0,
+          "decay": 0.0,
+          "cosine": false,
+          "id": "lr3e4_100"
+        },
+        {
+          "family": "nn",
+          "hidden": [
+            32,
+            32
+          ],
+          "lr": 3e-05,
+          "epochs": 300,
+          "class_power": 0.0,
+          "dropout": 0.0,
+          "decay": 0.0,
+          "cosine": false,
+          "id": "lr3e5_300"
+        },
+        {
+          "family": "nn",
+          "hidden": [
+            32,
+            32
+          ],
+          "lr": 0.0001,
+          "epochs": 300,
+          "class_power": 0.0,
+          "dropout": 0.0,
+          "decay": 0.0,
+          "cosine": false,
+          "id": "lr1e4_300"
+        },
+        {
+          "family": "nn",
+          "hidden": [
+            32,
+            32
+          ],
+          "lr": 0.0003,
+          "epochs": 300,
+          "class_power": 0.0,
+          "dropout": 0.0,
+          "decay": 0.0,
+          "cosine": false,
+          "id": "lr3e4_300"
+        },
+        {
+          "family": "nn",
+          "hidden": [
+            32,
+            32
+          ],
+          "lr": 0.0003,
+          "epochs": 300,
+          "class_power": 0.0,
+          "dropout": 0.0,
+          "decay": 0.0,
+          "cosine": true,
+          "id": "cosine3e4"
+        },
+        {
+          "family": "nn",
+          "hidden": [
+            32,
+            32
+          ],
+          "lr": 0.001,
+          "epochs": 300,
+          "class_power": 0.0,
+          "dropout": 0.0,
+          "decay": 0.0,
+          "cosine": true,
+          "id": "cosine1e3"
+        },
+        {
+          "family": "nn",
+          "hidden": [
+            32,
+            32
+          ],
+          "lr": 0.0003,
+          "epochs": 300,
+          "class_power": 0.5,
+          "dropout": 0.0,
+          "decay": 0.0,
+          "cosine": false,
+          "id": "balanced_sqrt"
+        },
+        {
+          "family": "nn",
+          "hidden": [
+            32,
+            32
+          ],
+          "lr": 0.0003,
+          "epochs": 300,
+          "class_power": 1.0,
+          "dropout": 0.0,
+          "decay": 0.0,
+          "cosine": false,
+          "id": "balanced_full"
+        },
+        {
+          "family": "nn",
+          "hidden": [
+            64,
+            64
+          ],
+          "lr": 0.0003,
+          "epochs": 300,
+          "class_power": 0.0,
+          "dropout": 0.0,
+          "decay": 0.0,
+          "cosine": false,
+          "id": "wide64"
+        },
+        {
+          "family": "nn",
+          "hidden": [
+            128,
+            64
+          ],
+          "lr": 0.0003,
+          "epochs": 300,
+          "class_power": 0.0,
+          "dropout": 0.0,
+          "decay": 0.0,
+          "cosine": false,
+          "id": "wide128"
+        },
+        {
+          "family": "nn",
+          "hidden": [
+            64,
+            64
+          ],
+          "lr": 0.0003,
+          "epochs": 300,
+          "class_power": 0.0,
+          "dropout": 0.1,
+          "decay": 0.01,
+          "cosine": true,
+          "id": "wide64_regularized"
+        },
+        {
+          "family": "nn",
+          "hidden": [
+            64,
+            64
+          ],
+          "lr": 0.0003,
+          "epochs": 300,
+          "class_power": 0.5,
+          "dropout": 0.0,
+          "decay": 0.0,
+          "cosine": false,
+          "id": "wide64_balanced"
+        },
+        {
+          "id": "trees15",
+          "family": "tree",
+          "leaves": 15,
+          "l2": 1.0,
+          "lr": 0.05,
+          "rounds": 300,
+          "class_power": 0.0
+        },
+        {
+          "id": "trees31",
+          "family": "tree",
+          "leaves": 31,
+          "l2": 10.0,
+          "lr": 0.05,
+          "rounds": 300,
+          "class_power": 0.0
+        },
+        {
+          "id": "trees31_balanced",
+          "family": "tree",
+          "leaves": 31,
+          "l2": 10.0,
+          "lr": 0.05,
+          "rounds": 300,
+          "class_power": 0.5
+        }
+      ],
+      "primary": "endpoint validation Macro-F1",
+      "tie_breaks": [
+        "lower validation loss",
+        "id"
+      ],
+      "screen_fold": 1,
+      "screen_seed": 44,
+      "confirmation_folds": [
+        1,
+        2,
+        3
+      ],
+      "confirmation_seeds": [
+        44,
+        45,
+        46
+      ],
+      "selection": "two best non-control neural candidates and best tree candidate",
+      "checkpoint": "final budget",
+      "test_access": false,
+      "source_sha256": "f5e5b2671db5ddfdd67f6b27ff27bdcb054e4d2292af230d13519080c92345b3",
+      "development_sha256": "8d4dc2de07ac42bfcb039ba0e86bffc2bcb3facce8220f0acc4186bb4d4318b9",
+      "folds_sha256": "213fcd3f23a9f19e3578e2f7166308bd39ef7c0a8c8c6d608c8483c9caff37bd",
+      "environment": {
+        "python": "3.12.14",
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "threads": 1,
+        "versions": {
+          "numpy": "2.5.3",
+          "pandas": "3.0.5",
+          "scikit-learn": "1.9.1",
+          "torch": "2.14.0"
+        }
+      }
+    },
+    "longer_training": {
+      "candidates": [
+        {
+          "family": "nn",
+          "hidden": [
+            32,
+            32
+          ],
+          "lr": 0.0001,
+          "epochs": 600,
+          "class_power": 0.0,
+          "dropout": 0.0,
+          "decay": 0.0,
+          "cosine": false,
+          "id": "constant_600"
+        },
+        {
+          "family": "nn",
+          "hidden": [
+            32,
+            32
+          ],
+          "lr": 0.0003,
+          "epochs": 600,
+          "class_power": 0.0,
+          "dropout": 0.0,
+          "decay": 0.0,
+          "cosine": true,
+          "id": "cosine_600"
+        },
+        {
+          "family": "nn",
+          "hidden": [
+            32,
+            32
+          ],
+          "lr": 0.0001,
+          "epochs": 1000,
+          "class_power": 0.0,
+          "dropout": 0.0,
+          "decay": 0.0,
+          "cosine": false,
+          "id": "constant_1000"
+        },
+        {
+          "family": "nn",
+          "hidden": [
+            32,
+            32
+          ],
+          "lr": 0.0003,
+          "epochs": 1000,
+          "class_power": 0.0,
+          "dropout": 0.0,
+          "decay": 0.0,
+          "cosine": true,
+          "id": "cosine_1000"
+        }
+      ],
+      "screening_fold": 1,
+      "screening_seed": 44,
+      "primary": "endpoint validation Macro-F1",
+      "confirmation_folds": [
+        1,
+        2,
+        3
+      ],
+      "confirmation_seeds": [
+        44,
+        45,
+        46
+      ],
+      "checkpoint": "final budget",
+      "budget_selection": "mean Macro-F1 across both methods, then lower mean loss and fewer epochs",
+      "parent_protocol_sha256": "76acead06a24ce458952012a433c4bb3106820eaece93e3344784d91fe570a14",
+      "engine_source_sha256": "f5e5b2671db5ddfdd67f6b27ff27bdcb054e4d2292af230d13519080c92345b3",
+      "environment": {
+        "python": "3.12.14",
+        "platform": "macOS-26.6.2-arm64-arm-64bit",
+        "threads": 1,
+        "versions": {
+          "numpy": "2.5.3",
+          "pandas": "3.0.5",
+          "scikit-learn": "1.9.1",
+          "torch": "2.14.0"
+        }
+      },
+      "test_access": false
+    }
+  },
+  "recorded_gradient_evals": 1604400,
+  "recorded_seconds": 416.3158810865134,
+  "compute_scope": "47 fresh fits; two 600-epoch pilots are reused in the 45-fit table.",
+  "evidence_sha256": {
+    "runs.csv": "ae134041d3977080f9e945b3af7fea1bc795ef7d5935cae3af4fe46783a23e98",
+    "pilot.csv": "978537fa0bdc94b80931cd09a3fcf32197e2ece16ef34503108c46a61bac82e4",
+    "compute.csv": "b5cedbf1309dd5dbb5e49986d8a8d5b40f3dfb1b70aaa18b2cfdce851fb32841"
+  }
+}

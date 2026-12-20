@@ -1,0 +1,10 @@
+fold,seed,adam_reproduced,adamw_differs,coupled_differs
+1,44,True,True,True
+1,45,True,True,True
+1,46,True,True,True
+2,44,True,True,True
+2,45,True,True,True
+2,46,True,True,True
+3,44,True,True,True
+3,45,True,True,True
+3,46,True,True,True

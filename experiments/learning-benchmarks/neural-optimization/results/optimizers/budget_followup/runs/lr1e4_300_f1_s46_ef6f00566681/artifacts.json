@@ -1,0 +1,9 @@
+{
+  "summary.json": "ea368c014fe2b2af8382b0472592a6cb13d82aa5bfc053170aad1fe3d3272c94",
+  "model.pt": "3aeb12b46fde820f978857faf217d4ddc4a7fc6e5f751cbbe7f9b5f4fc421409",
+  "config.json": "185a8635e381379e4b9b2adb7db58ff04dec057e43e2940cf54a007d227f753a",
+  "history.csv": "4404d397366f4de6aa6f3e7eb85c46528322fbb8fb04742829c54ce65b52463e",
+  "preprocessing.joblib": "e95c926b6798942a81593f10eb836d5b62ff6892baf383d635ec34825f26b3a1",
+  "per_class.csv": "37dca864165b3e59b80f8075c7a3918b4e85fa452fa605ee39bf81d0dcbd1cc2",
+  "validation.npz": "8f4951ca34330a647379eeb0108845eaef3062a582930f8dc1bef3bc4a46dd99"
+}

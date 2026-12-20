@@ -1,0 +1,10 @@
+{
+  "cpu": "Apple M2 Max",
+  "physical_cores": 12,
+  "logical_cores": 12,
+  "memory_bytes": 34359738368,
+  "device": "cpu",
+  "torch_threads": 1,
+  "numeric_thread_limit": 1,
+  "timing": "sequential experiment runs; wall-clock results depend on system load"
+}

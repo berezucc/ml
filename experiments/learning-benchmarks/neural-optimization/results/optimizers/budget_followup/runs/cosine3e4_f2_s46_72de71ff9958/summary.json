@@ -1,0 +1,38 @@
+{
+  "id": "cosine3e4",
+  "family": "nn",
+  "fold": 2,
+  "seed": 46,
+  "run": "cosine3e4_f2_s46_72de71ff9958",
+  "parameters": 1989,
+  "epochs": 300,
+  "gradient_evals": 25200,
+  "boosting_rounds": 0,
+  "seconds": 6.571031874977052,
+  "diagnostic_passes": 62,
+  "initial_state_sha256": "27a4c5cb2995d5ac61b8ee7e18aa22c9b0aad79bbf5f7b7d11475c17a29f980c",
+  "state_sha256": "4c89d39159d36d66367139bea6ba799036022cab1302483fc1bf91a04a6f3aa1",
+  "train_class_counts": [
+    1905,
+    3746,
+    3181,
+    1327,
+    508
+  ],
+  "class_weights": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "train_loss": 1.097062587738037,
+  "train_accuracy": 0.4969532202118684,
+  "train_macro_f1": 0.47750531952713365,
+  "train_balanced_accuracy": 0.464363469650994,
+  "val_loss": 1.1276966333389282,
+  "val_accuracy": 0.478342396399775,
+  "val_macro_f1": 0.4520487987922664,
+  "val_balanced_accuracy": 0.4456695893954583,
+  "loss_gap": 0.030634045600891113
+}

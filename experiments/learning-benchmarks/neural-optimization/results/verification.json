@@ -1,0 +1,51 @@
+{
+  "verified_artifact_bundles": 435,
+  "training_configs_matching_current_source": 385,
+  "notebooks": {
+    "baseline": 10,
+    "ro": 21,
+    "optimizers": 23,
+    "regularization": 18,
+    "comparison": 16
+  },
+  "test_prediction_sets_checked": 198,
+  "final_conditions": 14,
+  "final_fits": 126,
+  "final_class_rows": 630,
+  "required_fits": 385,
+  "gradient_evals": 2679600,
+  "ro_function_evals": 342300,
+  "coverage_items": 25,
+  "verification_added_test_forward_passes": 0,
+  "refresh_date": "2026-10-18",
+  "unit_tests_passed": 23,
+  "source": "Fresh required-study training with the refactored notebooks.",
+  "previous_clean_run_matching_model_states": {
+    "baseline": 9,
+    "ro": 66,
+    "optimizers": 225,
+    "regularization": 85
+  },
+  "optional_followup": {
+    "date": "2026-10-17",
+    "fits": 47,
+    "test_passes": 0
+  },
+  "completed_test_forward_passes": 198,
+  "failed_test_forward_passes": 1,
+  "repaired_error": "Missing classification_metrics import in fresh comparison evaluation.",
+  "linux_execution_verified": false,
+  "data_sha256": {
+    "supervised-learning/data/base/sample.csv": "7ad3e7ab39c32b7e2547cc2406a863b253f0aa7421ef6afc5e8ca134d7d15eba",
+    "supervised-learning/data/base/development.csv": "8d4dc2de07ac42bfcb039ba0e86bffc2bcb3facce8220f0acc4186bb4d4318b9",
+    "supervised-learning/data/base/test.csv": "98e93485923f94212462d82ab909b20d9d1301f7225aab82bf74d5d238fae159",
+    "supervised-learning/results/nn/cv_folds.csv": "213fcd3f23a9f19e3578e2f7166308bd39ef7c0a8c8c6d608c8483c9caff37bd"
+  },
+  "shared_source_sha256": {
+    "src/audit.py": "cf8db995fea37788f6b17bbafdfa1590a2bebce4079758e2d8483a30dba9afe8",
+    "src/core.py": "d28eb61d630d5a91affcf3294c4a3012eb743cbc0c068f0480c61c46d3a6c554",
+    "src/plots.py": "7d6f66646cc3534be2de03eb75460b852e6ff8eba6a06f540f33083de44e3347",
+    "src/artifacts.py": "7d75f34dda32df69c0c4d4e4df6b341e6f5fca330929272842ff70b8f5014a37",
+    "src/training.py": "241774bd699ee066117d466b12cec4cde6db2af9e8131df303b40e25d7dbd489"
+  }
+}
