@@ -1,0 +1,114 @@
+{
+  "python": "3.12.14 (main, Sep  3 2026, 03:46:19) [Clang 21.1.8 ]",
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "machine": "arm64",
+  "device": "cpu",
+  "threads": 1,
+  "seed": 44,
+  "epochs": 100,
+  "batch_size": 128,
+  "optimizer": "plain SGD",
+  "momentum": 0,
+  "nesterov": false,
+  "l2": 0,
+  "activation": "relu",
+  "early_stopping": false,
+  "configs": {
+    "wide_lr0.001": {
+      "hidden": [
+        64
+      ],
+      "lr": 0.001
+    },
+    "wide_lr0.01": {
+      "hidden": [
+        64
+      ],
+      "lr": 0.01
+    },
+    "wide_lr0.1": {
+      "hidden": [
+        64
+      ],
+      "lr": 0.1
+    },
+    "medium_lr0.001": {
+      "hidden": [
+        32,
+        32
+      ],
+      "lr": 0.001
+    },
+    "medium_lr0.01": {
+      "hidden": [
+        32,
+        32
+      ],
+      "lr": 0.01
+    },
+    "medium_lr0.1": {
+      "hidden": [
+        32,
+        32
+      ],
+      "lr": 0.1
+    },
+    "deep_lr0.001": {
+      "hidden": [
+        24,
+        24,
+        24
+      ],
+      "lr": 0.001
+    },
+    "deep_lr0.01": {
+      "hidden": [
+        24,
+        24,
+        24
+      ],
+      "lr": 0.01
+    },
+    "deep_lr0.1": {
+      "hidden": [
+        24,
+        24,
+        24
+      ],
+      "lr": 0.1
+    }
+  },
+  "selected": {
+    "pytorch": "medium_lr0.01",
+    "sklearn": "medium_lr0.01"
+  },
+  "train_sizes": [
+    1000,
+    3000,
+    6000,
+    10000
+  ],
+  "data_settings": {
+    "target": "GenHlth",
+    "sample_size": 20000,
+    "sample_seed": 42,
+    "split_seed": 43,
+    "test_fraction": 0.2,
+    "stratify": "GenHlth",
+    "cv_folds": 3,
+    "cv_seed": 44,
+    "source_file": "diabetes_012_health_indicators_BRFSS2015.csv",
+    "source_sha256": "a971809d0786d2d7d7f6070f83dfe8af9d860ea33a79e0e2701c8a49f78f9861"
+  },
+  "versions": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.1",
+    "torch": "2.14.0",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.6.0"
+  },
+  "development_sha256": "8d4dc2de07ac42bfcb039ba0e86bffc2bcb3facce8220f0acc4186bb4d4318b9"
+}

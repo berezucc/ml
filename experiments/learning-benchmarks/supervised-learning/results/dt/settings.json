@@ -1,0 +1,12 @@
+{
+  "platform": "macOS-26.6.2-arm64-arm-64bit",
+  "machine": "arm64",
+  "python": "3.12.14",
+  "sklearn": "1.9.1",
+  "workers": 1,
+  "search_seconds": 1.306200582999736,
+  "selected_depth": 8,
+  "model_seed": 44,
+  "cv_seed": 44,
+  "cv_folds": 3
+}

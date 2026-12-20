@@ -1,0 +1,23 @@
+,type,dtype,missing,unique,min,max,invalid
+Diabetes_012,diabetes category,float64,0,3,0.0,2.0,0
+HighBP,binary,float64,0,2,0.0,1.0,0
+HighChol,binary,float64,0,2,0.0,1.0,0
+CholCheck,binary,float64,0,2,0.0,1.0,0
+BMI,continuous measurement,float64,0,84,12.0,98.0,0
+Smoker,binary,float64,0,2,0.0,1.0,0
+Stroke,binary,float64,0,2,0.0,1.0,0
+HeartDiseaseorAttack,binary,float64,0,2,0.0,1.0,0
+PhysActivity,binary,float64,0,2,0.0,1.0,0
+Fruits,binary,float64,0,2,0.0,1.0,0
+Veggies,binary,float64,0,2,0.0,1.0,0
+HvyAlcoholConsump,binary,float64,0,2,0.0,1.0,0
+AnyHealthcare,binary,float64,0,2,0.0,1.0,0
+NoDocbcCost,binary,float64,0,2,0.0,1.0,0
+GenHlth,target: ordered classes,float64,0,5,1.0,5.0,0
+MentHlth,day count,float64,0,31,0.0,30.0,0
+PhysHlth,day count,float64,0,31,0.0,30.0,0
+DiffWalk,binary,float64,0,2,0.0,1.0,0
+Sex,binary,float64,0,2,0.0,1.0,0
+Age,ordinal category,float64,0,13,1.0,13.0,0
+Education,ordinal category,float64,0,6,1.0,6.0,0
+Income,ordinal category,float64,0,8,1.0,8.0,0

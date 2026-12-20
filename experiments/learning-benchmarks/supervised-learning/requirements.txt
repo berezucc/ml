@@ -1,0 +1,5 @@
+-r results/nn/requirements.txt
+seaborn==0.13.2
+imbalanced-learn==0.14.2
+jupyterlab==4.6.3
+ipykernel==7.3.0

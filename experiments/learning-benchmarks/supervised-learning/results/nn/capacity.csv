@@ -1,0 +1,4 @@
+architecture,hidden,depth,parameters
+wide,"(64,)",1,1861
+medium,"(32, 32)",2,1989
+deep,"(24, 24, 24)",3,1901

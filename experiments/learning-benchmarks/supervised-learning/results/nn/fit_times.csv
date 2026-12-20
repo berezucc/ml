@@ -1,0 +1,5 @@
+model,config,parameters,epochs,fit_seconds
+pytorch_baseline,wide_lr0.01,1861,100,1.5742190000601113
+pytorch_tuned,medium_lr0.01,1989,100,1.8359598750248551
+sklearn_baseline,wide_lr0.01,1861,100,1.8731927500339225
+sklearn_tuned,medium_lr0.01,1989,100,1.9822518330765888

@@ -1,0 +1,12 @@
+{
+  "target": "GenHlth",
+  "sample_size": 20000,
+  "sample_seed": 42,
+  "split_seed": 43,
+  "test_fraction": 0.2,
+  "stratify": "GenHlth",
+  "cv_folds": 3,
+  "cv_seed": 44,
+  "source_file": "diabetes_012_health_indicators_BRFSS2015.csv",
+  "source_sha256": "a971809d0786d2d7d7f6070f83dfe8af9d860ea33a79e0e2701c8a49f78f9861"
+}
