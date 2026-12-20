@@ -7,7 +7,7 @@ Machine learning experiments, from-scratch implementations, coursework, and note
 | Directory | Contents |
 |---|---|
 | `implementations/` | Small from-scratch implementations of ML algorithms and primitives |
-| `experiments/` | Self-contained Kaggle entries and side projects |
+| `experiments/` | Self-contained Kaggle entries, learning benchmarks, and side projects |
 | `fundamentals/` | Homework and worked exercises from ML courses (TMU + Kaggle Learn) |
 | `notes/` | Topic notes and cheatsheets |
 | `paper-notes/` | Paper notes (in progress) |
