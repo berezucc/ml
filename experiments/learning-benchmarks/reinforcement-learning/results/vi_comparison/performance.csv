@@ -1,0 +1,5 @@
+grid,solver,mean,std
+coarse,bettermdptools,203.454,4.750792565456837
+coarse,local,203.454,4.750792565456837
+fine,bettermdptools,304.052,45.579474218117085
+fine,local,304.052,45.579474218117085

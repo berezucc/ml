@@ -1,0 +1,34 @@
+{
+  "wall_seconds": 19.670110873878002,
+  "phase_seconds": {
+    "planning": 4.457373291254044,
+    "control": 5.604569207876921,
+    "deep": 3.7472698749043047,
+    "summarize": 3.3817766248248518,
+    "figures": 2.4791218750178814
+  },
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "python": "3.11.13",
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "gymnasium": "1.4.0",
+    "matplotlib": "3.11.2",
+    "pandas": "2.3.3"
+  },
+  "parent_commit": "745977ee19de6d941ca8221c4cc5331ed8581995",
+  "dirty": true,
+  "sha256": {
+    "configs/starter.toml": "64f1d59b8ea3c01585842ee13bf82c82d4465cfd13d6f971281f5fb66c3bd206",
+    "study/brief.py": "1d036fa7b60fde4b952d30da6d2f74dbe126e9dcaf1b8d1fb6252135af4f7da9",
+    "study/checks.py": "91ca3c3d29a7a8b80a90bb890aeb4abc3385331b90b95d33905d5edbc6f5907c",
+    "study/common.py": "c22b026a7abf96c1b89cde17b01d832f2dd09a57664447fb68338a1bc89a2da1",
+    "study/control.py": "cc638adf37ad6d6806443eed345390ad57dcbec92ade018dabd5b8b87b2b2ac7",
+    "study/deep.py": "597db4fa91002fd2e6f447a44071bbf1563fd924ac24da6764d599dfc1cfbd30",
+    "study/figures.py": "6f5a699d1a90a176bf87c8fe185819ddc59f3f1c0b2ff1b3cbf12be36eb24d85",
+    "study/planning.py": "92a5ee240b5ac6c9d0f0a4136f7737b5817c014cff275669dabda21e1a613fba",
+    "study/summarize.py": "6b605530d34b2b32ef191de0616fb990437c299110c97507a70eedfd85acfbe6",
+    "study/tables.py": "fbe18795037100bd55ba5d651152225929c3dab9c0ff91eeab8ed6c6a1daba97",
+    "uv.lock": "326333f03b6dfe89b6ae8e002930018769ae5a9a4f36313d82759060d04bd20c"
+  }
+}

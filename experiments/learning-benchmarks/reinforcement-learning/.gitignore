@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+results/smoke*.json
+results/study/
+results/tabular_score/development/
+results/tabular_score/test/

@@ -1,0 +1,5 @@
+# CartPole follow-up protocol
+
+Keep all five original training seeds. Extend DQN and Double DQN to 100,000 interactions without changing the original exploration schedule, architecture, replay, learning rate or target cadence. Cross the target rule with two losses: original Huber and half squared TD error. Squared loss gives larger residuals more influence, including errors on failure transitions. This is a diagnostic hypothesis, not a claimed cause.
+
+Record greedy development returns at 10k, 25k, 50k and 100k steps. Report all four final combinations without checkpoint or loss selection. Use 30 paired development starts per seed and 100 fresh paired final starts per seed (300000 + 1000 × training seed + episode). Report mean and sample SD across training seeds and paired Double-minus-vanilla differences within loss. For budget context extend the selected coarse-grid SARSA and Q configurations to 100k, scaling their original epsilon horizon with budget. Compare endpoint returns on the same starts. Neural epsilon reaches its floor at 6k. Differences between algorithm families include this schedule difference.

@@ -1,0 +1,3 @@
+environment,episodes,mean_return,min_steps,mean_steps,max_steps,terminated,truncated
+Blackjack-v1,50,-0.28,1,1.42,3,50,0
+CartPole-v1,50,22.98,8,22.98,47,50,0

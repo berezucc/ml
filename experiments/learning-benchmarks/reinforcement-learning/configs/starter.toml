@@ -1,0 +1,22 @@
+# Proposed starting settings, not tuned configurations or completed experiments.
+seeds = [11, 23, 37, 53, 71]
+
+[smoke]
+episodes_per_seed = 10
+output = "results/smoke.json"
+
+[blackjack]
+id = "Blackjack-v1"
+natural = false
+sab = false
+
+[cartpole]
+id = "CartPole-v1"
+
+# Order: cart position, cart velocity, pole angle (radians), angular velocity.
+# Candidate grids only; the smoke check does not discretize observations.
+[discretization]
+lower = [-2.4, -3.0, -0.20943951023931953, -3.5]
+upper = [2.4, 3.0, 0.20943951023931953, 3.5]
+coarse_bins = [3, 3, 6, 6]  # 324 nonterminal bins
+fine_bins = [5, 5, 12, 12]  # 3600 nonterminal bins

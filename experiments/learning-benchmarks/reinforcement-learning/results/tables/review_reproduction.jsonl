@@ -1,0 +1,15 @@
+{"arguments": ["-m", "rl_benchmarks"], "revision": "caff92d49d3018f31f1582078a2c799e5a6282f4", "dirty_at_start": true, "python": "3.11.13", "seconds": 0.731882750056684, "returncode": 0}
+{"arguments": ["study/planning.py"], "revision": "caff92d49d3018f31f1582078a2c799e5a6282f4", "dirty_at_start": true, "python": "3.11.13", "seconds": 6.298294666688889, "returncode": 0}
+{"arguments": ["study/control.py"], "revision": "caff92d49d3018f31f1582078a2c799e5a6282f4", "dirty_at_start": true, "python": "3.11.13", "seconds": 4.610531458631158, "returncode": 0}
+{"arguments": ["study/deep.py"], "revision": "caff92d49d3018f31f1582078a2c799e5a6282f4", "dirty_at_start": true, "python": "3.11.13", "seconds": 3.4825476673431695, "returncode": 0}
+{"arguments": ["study/summarize.py"], "revision": "caff92d49d3018f31f1582078a2c799e5a6282f4", "dirty_at_start": true, "python": "3.11.13", "seconds": 2.526845999993384, "returncode": 0}
+{"arguments": ["study/figures.py"], "revision": "caff92d49d3018f31f1582078a2c799e5a6282f4", "dirty_at_start": true, "python": "3.11.13", "seconds": 3.6750119160860777, "returncode": 0}
+{"arguments": ["study/checks.py"], "revision": "caff92d49d3018f31f1582078a2c799e5a6282f4", "dirty_at_start": true, "python": "3.11.13", "seconds": 0.37453195825219154, "returncode": 0}
+{"arguments": ["study/tables.py"], "revision": "caff92d49d3018f31f1582078a2c799e5a6282f4", "dirty_at_start": true, "python": "3.11.13", "seconds": 0.4137959163635969, "returncode": 0}
+{"arguments": ["study/extension.py"], "revision": "caff92d49d3018f31f1582078a2c799e5a6282f4", "dirty_at_start": true, "python": "3.11.13", "seconds": 19.793038583826274, "returncode": 0}
+{"arguments": ["study/extension_figure.py"], "revision": "caff92d49d3018f31f1582078a2c799e5a6282f4", "dirty_at_start": true, "python": "3.11.13", "seconds": 0.974326082970947, "returncode": 0}
+{"arguments": ["study/matched_evaluation.py"], "revision": "caff92d49d3018f31f1582078a2c799e5a6282f4", "dirty_at_start": true, "python": "3.11.13", "seconds": 2.601382292341441, "returncode": 0}
+{"arguments": ["study/dqn_replication.py"], "revision": "caff92d49d3018f31f1582078a2c799e5a6282f4", "dirty_at_start": true, "python": "3.11.13", "seconds": 72.2240504170768, "returncode": 0}
+{"arguments": ["study/dqn_diagnostics.py"], "revision": "caff92d49d3018f31f1582078a2c799e5a6282f4", "dirty_at_start": true, "python": "3.11.13", "seconds": 0.4842263339087367, "returncode": 0}
+{"arguments": ["study/dqn_replication_figure.py"], "revision": "caff92d49d3018f31f1582078a2c799e5a6282f4", "dirty_at_start": true, "python": "3.11.13", "seconds": 0.8473302503116429, "returncode": 0}
+{"arguments": ["study/brief.py"], "revision": "caff92d49d3018f31f1582078a2c799e5a6282f4", "dirty_at_start": true, "python": "3.11.13", "seconds": 0.6338771670125425, "returncode": 0}
